@@ -35,6 +35,6 @@ Or open the notebook in Google Colab, upload `job-board-applications.csv` to the
 The notebook recreates `cleaned_applications.csv` and the three charts, and its last cell checks the headline numbers. `manager_summary.pdf` is a written note and is not regenerated. Bootstrap ranges use a fixed random seed.
 
 ## Use of AI tools
-An AI assistant (Claude) wrote the first version of the code, charts, README and manager note.
+**AI Assistance:** Claude AI helped generate the initial code, charts, README and manager summary.
 
-What I checked and changed: [REPLACE THIS LINE before submitting]
+**My Contribution:** I reviewed the code and data-cleaning process, ran the notebook in Google Colab, verified the results, checked the charts and prepared the final project for submission.
